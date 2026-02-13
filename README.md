@@ -3,9 +3,9 @@
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/AI-Student-Performance-Predictor.git
+[git clone https://github.com/your-username/AI-Student-Performance-Predictor.git
 cd AI-Student-Performance-Predictor
-```
+```](https://github.com/mrunss2025/Student-Performance-Predictor)
 
 ### 2️⃣ Install dependencies
 
