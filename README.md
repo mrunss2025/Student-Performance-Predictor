@@ -1,19 +1,17 @@
-## 💻 Installation & Setup
+## ▶ How to Run the Project
 
-### 1️⃣ Clone the repository
-
-```bash
-[git clone https://github.com/your-username/AI-Student-Performance-Predictor.git
-cd AI-Student-Performance-Predictor
-```](https://github.com/mrunss2025/Student-Performance-Predictor)
-
-### 2️⃣ Install dependencies
-
+### 1. Install Requirements
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3️⃣ Run the application
+```bash
+python train_model.py
+```
 
+### 2. Run the Streamlit App
 ```bash
 streamlit run s_app.py
+```
+
+The app will open in your browser.
